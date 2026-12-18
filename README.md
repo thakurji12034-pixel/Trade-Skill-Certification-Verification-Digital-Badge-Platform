@@ -4,13 +4,17 @@ A production-ready full-stack MERN platform enabling approved ITI colleges, poly
 
 ---
 
-## Live Deployment
+## Live Deployment & Deliverable Links
 
 - **Live Web App (Vercel):** https://tradeskill-two.vercel.app
-- **Live REST API (Render):** https://tradeskill-api.onrender.com (Health check: `https://tradeskill-api.onrender.com/api/health`)
+- **Live REST API (Render):** https://tradeskill-api.onrender.com (Health check: https://tradeskill-api.onrender.com/api/health)
+- **GitHub Repository:** https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform
 - **Database:** MongoDB Atlas (`tradeskill` database)
-- **Project Report (PDF):** [TradeSkill_Project_Report.pdf](./docs/report/TradeSkill_Project_Report.pdf)
-- **Project Explanation Video (MP4):** [TradeSkill_Project_Explanation.mp4](./docs/demo/TradeSkill_Project_Explanation.mp4)
+- **Detailed Project Report (PDF, 43 Pages):** [Download TradeSkill_Project_Report.pdf](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/report/TradeSkill_Project_Report.pdf) ([local](./docs/report/TradeSkill_Project_Report.pdf))
+- **Detailed Project Report (DOCX):** [Download TradeSkill_Project_Report.docx](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/report/TradeSkill_Project_Report.docx) ([local](./docs/report/TradeSkill_Project_Report.docx))
+- **Project Explanation Video (Narrated MP4):** [Watch TradeSkill_Project_Explanation.mp4](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/demo/TradeSkill_Project_Explanation.mp4) ([local](./docs/demo/TradeSkill_Project_Explanation.mp4))
+- **Internship Experience & Feedback Video (Narrated MP4):** [Watch TradeSkill_Internship_Experience_and_Feedback.mp4](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/demo/TradeSkill_Internship_Experience_and_Feedback.mp4) ([local](./docs/demo/TradeSkill_Internship_Experience_and_Feedback.mp4))
+- **Sample Verified Certificate PDF:** [Download TSC-2026-000001 PDF](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/report/sample_certificate_TSC-2026-000001.pdf) ([local](./docs/report/sample_certificate_TSC-2026-000001.pdf))
 
 ---
 
@@ -101,6 +105,11 @@ A production-ready full-stack MERN platform enabling approved ITI colleges, poly
 
 ---
 
-## Documentation
-- [Product Requirements Document (PRD)](./docs/PRD.md)
-- [System Architecture & Database Design](./docs/ARCHITECTURE.md)
+## Documentation & Screenshots
+- [Product Requirements Document (PRD)](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/blob/main/docs/PRD.md) ([local](./docs/PRD.md))
+- [System Architecture & Database Design](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/blob/main/docs/ARCHITECTURE.md) ([local](./docs/ARCHITECTURE.md))
+- [43-Page Project Report (PDF)](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/report/TradeSkill_Project_Report.pdf)
+- [43-Page Project Report (DOCX)](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/report/TradeSkill_Project_Report.docx)
+- [Project Explanation Video (MP4)](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/demo/TradeSkill_Project_Explanation.mp4)
+- [Internship Experience & Feedback Video (MP4)](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/demo/TradeSkill_Internship_Experience_and_Feedback.mp4)
+- [Report Screenshots & Architecture Diagrams](./docs/report/images/)
