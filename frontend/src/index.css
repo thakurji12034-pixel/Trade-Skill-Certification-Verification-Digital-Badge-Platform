@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+html, body {
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+@layer utilities {
+  .trust-navy {
+    background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 65%, #1e40af 100%);
+  }
+}
