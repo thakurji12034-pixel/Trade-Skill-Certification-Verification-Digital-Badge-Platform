@@ -9,6 +9,7 @@ A production-ready full-stack MERN platform enabling approved ITI colleges, poly
 - **Live Web App (Vercel):** https://tradeskill-two.vercel.app
 - **Live REST API (Render):** https://tradeskill-api.onrender.com (Health check: https://tradeskill-api.onrender.com/api/health)
 - **GitHub Repository:** https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform
+- **All Direct Submission Links (Copy-Ready):** [PROJECT_LINKS.md](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/blob/main/PROJECT_LINKS.md) ([local](./PROJECT_LINKS.md))
 - **Database:** MongoDB Atlas (`tradeskill` database)
 - **Detailed Project Report (PDF, 43 Pages):** [Download TradeSkill_Project_Report.pdf](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/report/TradeSkill_Project_Report.pdf) ([local](./docs/report/TradeSkill_Project_Report.pdf))
 - **Detailed Project Report (DOCX):** [Download TradeSkill_Project_Report.docx](https://github.com/thakurji12034-pixel/Trade-Skill-Certification-Verification-Digital-Badge-Platform/raw/main/docs/report/TradeSkill_Project_Report.docx) ([local](./docs/report/TradeSkill_Project_Report.docx))
