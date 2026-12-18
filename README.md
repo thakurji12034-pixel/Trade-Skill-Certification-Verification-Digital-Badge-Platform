@@ -4,6 +4,16 @@ A production-ready full-stack MERN platform enabling approved ITI colleges, poly
 
 ---
 
+## Live Deployment
+
+- **Live Web App (Vercel):** https://tradeskill-two.vercel.app
+- **Live REST API (Render):** https://tradeskill-api.onrender.com (Health check: `https://tradeskill-api.onrender.com/api/health`)
+- **Database:** MongoDB Atlas (`tradeskill` database)
+- **Project Report (PDF):** [TradeSkill_Project_Report.pdf](./docs/report/TradeSkill_Project_Report.pdf)
+- **Project Explanation Video (MP4):** [TradeSkill_Project_Explanation.mp4](./docs/demo/TradeSkill_Project_Explanation.mp4)
+
+---
+
 ## Key Features
 
 1. **Public Certificate Verification (No Login Required)**

@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, it, before, after } from 'node:test';
 import assert from 'node:assert/strict';
 import request from 'supertest';
@@ -26,9 +28,13 @@ let issuedCertId;
 let issuedBadgeCode;
 let sampleRevokedId;
 
+const testDbDir = path.resolve('.tmp_mongo_test');
+
 describe('TradeSkill API Integration Suite', () => {
   before(async () => {
-    mongod = await MongoMemoryServer.create();
+    fs.rmSync(testDbDir, { recursive: true, force: true });
+    fs.mkdirSync(testDbDir, { recursive: true });
+    mongod = await MongoMemoryServer.create({ instance: { dbPath: testDbDir } });
     await mongoose.connect(mongod.getUri());
     const summary = await seedDatabase();
     sampleRevokedId = summary.sampleRevokedId;
@@ -37,6 +43,7 @@ describe('TradeSkill API Integration Suite', () => {
   after(async () => {
     await mongoose.disconnect();
     if (mongod) await mongod.stop();
+    fs.rmSync(testDbDir, { recursive: true, force: true });
   });
 
   it('API-01: GET /api/health returns 200 healthy', async () => {

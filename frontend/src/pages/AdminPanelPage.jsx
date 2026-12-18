@@ -29,7 +29,12 @@ import { adminApi } from '../api/endpoints.js';
 import { useToast } from '../context/ToastContext.jsx';
 import { LoadingSkeleton, ErrorAlert } from '../components/StateViews.jsx';
 
-const PIE_COLORS = ['#059669', '#DC2626', '#64748B', '#D97706'];
+const PIE_COLOR_MAP = {
+  VALID: '#059669',
+  REVOKED: '#DC2626',
+  NOT_FOUND: '#64748B',
+  TAMPERED: '#D97706',
+};
 
 export default function AdminPanelPage() {
   const { addToast } = useToast();
@@ -255,8 +260,8 @@ export default function AdminPanelPage() {
                     outerRadius={88}
                     label
                   >
-                    {analytics.verificationBreakdown.map((_, idx) => (
-                      <Cell key={idx} fill={PIE_COLORS[idx % PIE_COLORS.length]} />
+                    {analytics.verificationBreakdown.map((entry, idx) => (
+                      <Cell key={idx} fill={PIE_COLOR_MAP[entry.result] || '#1E3A8A'} />
                     ))}
                   </Pie>
                   <Tooltip />

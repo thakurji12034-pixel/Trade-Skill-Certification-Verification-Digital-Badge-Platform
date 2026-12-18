@@ -62,19 +62,19 @@ export function generateBadgeSvg({
   <text x="260" y="192" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.6" fill="#FFFFFF">${escapeXml(ribbonText)}</text>
 
   <!-- Trade Title -->
-  <text x="260" y="242" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="25" font-weight="800" fill="#FFFFFF">${escapeXml(truncate(tradeName, 24))}</text>
-  <text x="260" y="270" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="600" fill="#FDE68A">NSQF Level ${escapeXml(String(nsqfLevel))} · Grade: ${escapeXml(grade)}</text>
+  <text x="260" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="800" fill="#FFFFFF">${escapeXml(truncate(tradeName, 24))}</text>
+  <text x="260" y="262" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#FDE68A">NSQF Level ${escapeXml(String(nsqfLevel))} · Grade: ${escapeXml(grade)}</text>
 
   <!-- Divider -->
-  <line x1="130" y1="290" x2="390" y2="290" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
+  <line x1="130" y1="278" x2="390" y2="278" stroke="rgba(255,255,255,0.22)" stroke-width="1.5"/>
 
   <!-- Recipient & Institute -->
-  <text x="260" y="320" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#93C5FD">AWARDED TO</text>
-  <text x="260" y="346" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="700" fill="#FFFFFF">${escapeXml(truncate(studentName, 28))}</text>
-  <text x="260" y="376" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12.5" fill="#CBD5E1">${escapeXml(truncate(instituteName, 36))}</text>
+  <text x="260" y="302" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" fill="#93C5FD">AWARDED TO</text>
+  <text x="260" y="326" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="18.5" font-weight="700" fill="#FFFFFF">${escapeXml(truncate(studentName, 28))}</text>
+  <text x="260" y="352" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#CBD5E1">${escapeXml(truncate(instituteName, 34))}</text>
 
   <!-- Footer IDs -->
-  <text x="260" y="410" text-anchor="middle" font-family="Consolas, monospace" font-size="12" font-weight="700" fill="#A7F3D0">${escapeXml(certificateId)} · ${escapeXml(badgeCode)}</text>
-  <text x="260" y="432" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#94A3B8">Issued ${escapeXml(dateText)}</text>
+  <text x="260" y="382" text-anchor="middle" font-family="Consolas, monospace" font-size="11" font-weight="700" fill="#A7F3D0">${escapeXml(certificateId)} · ${escapeXml(badgeCode)}</text>
+  <text x="260" y="402" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="10.5" fill="#94A3B8">Issued ${escapeXml(dateText)}</text>
 </svg>`;
 }
